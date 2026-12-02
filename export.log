@@ -1,0 +1,61 @@
+2026-11-29 10:46:12,243 INFO  Logger.cs: 70 - 
+--------------------------------------------------------------------------------
+2026-11-29 10:46:12,280 INFO  Logger.cs: 71 - Logging commencing for SW2URDF exporter
+2026-11-29 10:46:12,282 INFO  Logger.cs: 73 - Commit version 1.6.0-4-g7f85cfe
+2026-11-29 10:46:12,282 INFO  Logger.cs: 74 - Build version 1.6.7995.38578
+2026-11-29 10:46:12,284 INFO  SwAddin.cs: 192 - Attempting to connect to SW
+2026-11-29 10:46:12,285 INFO  SwAddin.cs: 197 - Setting up callbacks
+2026-11-29 10:46:12,285 INFO  SwAddin.cs: 201 - Setting up command manager
+2026-11-29 10:46:12,286 INFO  SwAddin.cs: 204 - Adding command manager
+2026-11-29 10:46:12,288 INFO  SwAddin.cs: 263 - Adding Assembly export to file menu
+2026-11-29 10:46:12,289 INFO  SwAddin.cs: 272 - Adding Part export to file menu
+2026-11-29 10:46:12,289 INFO  SwAddin.cs: 210 - Adding event handlers
+2026-11-29 10:46:12,292 INFO  SwAddin.cs: 217 - Connecting plugin to SolidWorks
+2026-11-29 10:52:43,636 INFO  SwAddin.cs: 294 - Assembly export called for file fullbot
+2026-11-29 10:52:46,909 INFO  SwAddin.cs: 313 - Saving assembly
+2026-11-29 10:52:47,348 INFO  SwAddin.cs: 316 - Opening property manager
+2026-11-29 10:52:47,365 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from fullbot
+2026-11-29 10:52:47,370 INFO  ExportHelperExtension.cs: 1136 - Found 15 in fullbot
+2026-11-29 10:52:47,381 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in fullbot
+2026-11-29 10:52:47,381 INFO  ExportHelperExtension.cs: 1148 - Proceeding through assembly components
+2026-11-29 10:52:47,383 INFO  ExportHelperExtension.cs: 1160 - 5 components to check
+2026-11-29 10:52:47,385 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from Part1-1
+2026-11-29 10:52:47,385 INFO  ExportHelperExtension.cs: 1136 - Found 5 in Part1-1
+2026-11-29 10:52:47,388 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in Part1-1
+2026-11-29 10:52:47,389 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from Assem1-1
+2026-11-29 10:52:47,389 INFO  ExportHelperExtension.cs: 1136 - Found 62 in Assem1-1
+2026-11-29 10:52:47,427 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in Assem1-1
+2026-11-29 10:52:47,428 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from Assem1-3
+2026-11-29 10:52:47,428 INFO  ExportHelperExtension.cs: 1136 - Found 62 in Assem1-3
+2026-11-29 10:52:47,429 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in Assem1-3
+2026-11-29 10:52:47,429 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from Assem1-2
+2026-11-29 10:52:47,429 INFO  ExportHelperExtension.cs: 1136 - Found 62 in Assem1-2
+2026-11-29 10:52:47,430 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in Assem1-2
+2026-11-29 10:52:47,430 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [CoordSys] from Assem1-4
+2026-11-29 10:52:47,431 INFO  ExportHelperExtension.cs: 1136 - Found 62 in Assem1-4
+2026-11-29 10:52:47,431 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [CoordSys] in Assem1-4
+2026-11-29 10:52:47,431 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from fullbot
+2026-11-29 10:52:47,432 INFO  ExportHelperExtension.cs: 1136 - Found 15 in fullbot
+2026-11-29 10:52:47,432 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in fullbot
+2026-11-29 10:52:47,432 INFO  ExportHelperExtension.cs: 1148 - Proceeding through assembly components
+2026-11-29 10:52:47,432 INFO  ExportHelperExtension.cs: 1160 - 5 components to check
+2026-11-29 10:52:47,433 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from Part1-1
+2026-11-29 10:52:47,433 INFO  ExportHelperExtension.cs: 1136 - Found 5 in Part1-1
+2026-11-29 10:52:47,433 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in Part1-1
+2026-11-29 10:52:47,434 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from Assem1-1
+2026-11-29 10:52:47,434 INFO  ExportHelperExtension.cs: 1136 - Found 62 in Assem1-1
+2026-11-29 10:52:47,434 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in Assem1-1
+2026-11-29 10:52:47,435 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from Assem1-3
+2026-11-29 10:52:47,435 INFO  ExportHelperExtension.cs: 1136 - Found 62 in Assem1-3
+2026-11-29 10:52:47,435 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in Assem1-3
+2026-11-29 10:52:47,436 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from Assem1-2
+2026-11-29 10:52:47,436 INFO  ExportHelperExtension.cs: 1136 - Found 62 in Assem1-2
+2026-11-29 10:52:47,437 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in Assem1-2
+2026-11-29 10:52:47,437 INFO  ExportHelperExtension.cs: 1125 - Retrieving features of type [RefAxis] from Assem1-4
+2026-11-29 10:52:47,437 INFO  ExportHelperExtension.cs: 1136 - Found 62 in Assem1-4
+2026-11-29 10:52:47,438 INFO  ExportHelperExtension.cs: 1145 - Found 0 features of type [RefAxis] in Assem1-4
+2026-11-29 10:52:47,538 INFO  SwAddin.cs: 339 - Loading config tree
+2026-11-29 10:52:47,541 INFO  ExportPropertyManagerExtension.cs: 520 - Starting new configuration
+2026-11-29 10:52:47,547 INFO  SwAddin.cs: 344 - Showing property manager
+2026-11-29 10:55:22,241 INFO  SwAddin.cs: 282 - Removing assembly export from file menu
+2026-11-29 10:55:22,242 INFO  SwAddin.cs: 284 - Removing part export from file menu

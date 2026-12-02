@@ -1,0 +1,9 @@
+build/
+install/
+log/
+__pycache__/
+*.pyc
+*.bak
+*.broken
+*.pre_drive
+frames.pdf
